@@ -2,7 +2,8 @@
   "bom": "8f76a4a0f6b9528afefb2a23019a0031f717c06a89378d9a9fa0254ef85c4aa7",
   "bom_fields": "Reference,Value,Footprint,MPN,${DNP}",
   "kicad_cli": "10.0.7",
-  "netlist": "4061571dcc1e64d1788c700bfaff2006f02db12c25a95ee9559fe6b29d3c3e29",
+  "netlist": "eaa8303e1f6a0f5358ff0a711a4a2002bad6080862692263616a64d90e6b0e05",
+  "output_path": "pnp/pcb/mobo/mobo.skanda.net",
   "sources": {
     "RS485.kicad_sch": "3d7e1cc2810179ece46deb0eaaa86c0951c88c8fbdf9772c63544b89cb2c704f",
     "lighting.kicad_sch": "8cc8dbda996502fefa423490d1990b316e718b65a1a9fa269711f0200e922087",
